@@ -1,6 +1,7 @@
 html {
   box-sizing: border-box;
   overflow-x: hidden;
+  scroll-behavior: smooth;
 }
 *, *::before, *::after {
   box-sizing: inherit;
@@ -758,6 +759,7 @@ section {
     margin-top: auto;
     align-self: center;
 }
+
 
 /* ======================================================
    GALLERY PREVIEW (auto-moving carousel on homepage)
